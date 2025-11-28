@@ -1,0 +1,29 @@
+
+	Arithmetric operation
+	
+
+clear 
+echo "Enter number" 
+read a 
+echo "Enter number" 
+read b 
+echo "Arithmetic Operations" 
+echo "1. Addition" 
+echo "2. Subtraction" 
+echo "3. Multiplication" 
+echo "4. Division" 
+echo "Enter your choice 1-4" 
+read ch 
+case $ch in 
+1) c=`expr $a + $b` 
+;; 
+2) c=`expr $a - $b` 
+;; 
+3) c=`expr $a \* $b` 
+;; 
+4) c=`expr $a / $b` 
+;; 
+*) echo "Invalid choice" 
+;; 
+esac 
+echo "Result - $c"

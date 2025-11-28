@@ -1,0 +1,17 @@
+	swap without temp
+
+echo "Enter a 1 no:"
+read a
+echo "Enter a 2 no:"
+read b
+echo "swapping without temp"
+echo "A=$a"
+echo "B=$b"
+echo "Before swap"
+a=`expr $a + $b`
+b=`expr $a - $b`
+a=`expr $a - $b`
+echo "After swap"
+echo "A=$a"
+echo "B=$b"
+

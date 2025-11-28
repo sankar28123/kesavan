@@ -1,0 +1,22 @@
+
+
+	Age calculation
+
+
+clear
+echo "Enter your name"
+read name
+
+echo "Enter date of birth(yyyy-mm-dd)"
+read dob
+
+#Get today's date in seconds since epoch
+d1=$(date +%s)
+
+#Get DOB in seconds since epoch
+d2=$(date -d "$dob" +%s)
+
+#Calculate age in years(approximate)
+age=$(((d1-d2) / (60*60*24*365)))
+
+echo "$name, you are $age years old."

@@ -1,0 +1,19 @@
+
+	sum of average no
+
+
+clear 
+i=1 
+sum=0 
+echo "Enter No.of elements need??" 
+read a 
+while  [  $i  -le  $a  ] 
+do 
+echo "Enter $i number" 
+read n 
+sum=`expr  $sum + $n` 
+i=`expr  $i + 1` 
+done 
+avg=`expr  $sum / $a` 
+echo "Sum of given numbers = $sum" 
+echo "Average of given numbers = $avg"

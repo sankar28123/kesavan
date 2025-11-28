@@ -1,0 +1,13 @@
+
+	sorting
+
+
+
+clear
+echo "Enter number seperated by space:"
+read -a numbers
+echo "Numbers sorted:"
+for num in $(echo "${numbers[@]}" | tr ' ' '\n' | sort -n)
+do
+        echo $num
+done

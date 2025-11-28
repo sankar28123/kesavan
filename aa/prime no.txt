@@ -1,0 +1,29 @@
+
+	prime no
+
+
+clear 
+echo  "Enter starting range" 
+read a 
+echo  "Enter ending range" 
+read b 
+while [ $a -le $b ] 
+do 
+cnt=0 
+i=2 
+while [ $i -lt $a ] 
+do 
+r=`expr $a % $i` 
+if [ $r -eq 0 ] 
+then  
+cnt=`expr $cnt + 1` 
+break 
+fi 
+i=`expr $i + 1` 
+done 
+if [ $cnt -eq 0 ] 
+then 
+echo $a 
+fi 
+a=`expr $a + 1` 
+done

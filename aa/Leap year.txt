@@ -1,0 +1,13 @@
+	Leap year
+
+
+clear 
+echo "Enter year" 
+read yr 
+r=`expr $yr % 4` 
+if [ $r -eq 0 ] 
+then 
+echo "Leap Year" 
+else 
+echo “Not a Leap Year” 
+fi 

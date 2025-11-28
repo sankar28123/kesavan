@@ -1,0 +1,14 @@
+	
+
+	file for directory
+
+
+clear 
+echo “Enter file name“ 
+read fn 
+if  [ -d  $fn  ] 
+then 
+echo  “$fn is a directory.“ 
+else 
+echo  “$fn is not a directory.“ 
+fi

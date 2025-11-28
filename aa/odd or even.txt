@@ -1,0 +1,13 @@
+
+	odd or even
+
+clear 
+echo "Enter the number:" 
+read n 
+c=`expr $n % 2` 
+if  [  $c -eq 0  ] 
+then 
+echo "Even number" 
+else 
+echo "Odd number"
+fi

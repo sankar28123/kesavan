@@ -1,0 +1,12 @@
+
+
+	upper and lower
+
+
+
+echo  “Enter the file name” 
+read filename 
+echo  “Before conversion” 
+cat  $filename 
+echo  “After conversion” 
+tr  ‘[a-z]’ ‘[A-Z]’ <$filename 

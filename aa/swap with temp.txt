@@ -1,0 +1,16 @@
+	Swapping with Temp
+
+echo "Enter a 1 no:"
+read a
+echo "Enter a 2 no:"
+read b
+echo "swapping without temp"
+echo "A=$a"
+echo "B=$b"
+echo "Before swap"
+temp=$a
+a=$b
+b=$temp
+echo "After swap"
+echo "A=$a"
+echo "B=$b"
